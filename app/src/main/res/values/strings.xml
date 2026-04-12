@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NIT3213 App</string>
+    <string name="login_subtitle">Sign in with your student credentials</string>
+    <string name="hint_username">First Name (e.g. John)</string>
+    <string name="hint_password">Student ID (e.g. s1234567)</string>
+    <string name="btn_login">Log In</string>
+    <string name="label_properties">Properties</string>
+    <string name="label_description">Description</string>
+</resources>
