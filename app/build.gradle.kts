@@ -76,5 +76,4 @@ dependencies {
     androidTestImplementation(libs.androidx.espresso.core)
 }
 
-// KAPT block removed - using KSP instead
 

@@ -28,6 +28,9 @@ object AppModule {
         }
         return OkHttpClient.Builder()
             .addInterceptor(logging)
+            .connectTimeout(60, java.util.concurrent.TimeUnit.SECONDS) // Increase to 60s
+            .readTimeout(60, java.util.concurrent.TimeUnit.SECONDS)    // Increase to 60s
+            .writeTimeout(60, java.util.concurrent.TimeUnit.SECONDS)   // Increase to 60s
             .build()
     }
 
