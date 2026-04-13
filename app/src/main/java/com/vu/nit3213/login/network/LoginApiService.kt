@@ -6,7 +6,7 @@ import retrofit2.http.Body
 import retrofit2.http.POST
 
 interface LoginApiService {
-    // Change endpoint to /footscray/auth, /sydney/auth, or /ort/auth based on your class location
+    // Change endpoint to /footscray/auth, /sydney/auth, or /ort/auth based on class location
     @POST("sydney/auth")
     suspend fun login(@Body request: LoginRequest): LoginResponse
 }

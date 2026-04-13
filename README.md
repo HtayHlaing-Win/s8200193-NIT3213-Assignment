@@ -82,15 +82,11 @@ app/src/main/java/com/vu/nit3213/
 
 2. **Set your campus endpoint**
 
-   Open `app/src/main/java/com/vu/nit3213/login/network/LoginApiService.kt` and update the `@POST` annotation to match your class location:
+   Open `C:\Users\palat\AndroidStudioProjects\MyFinalApp\app\src\main\java\com\vu\nit3213\login\network\LoginApiService.kt` and update the `@POST` annotation to match my class location:
 
    ```kotlin
-   @POST("footscray/auth")   // VU Footscray
-   // or
    @POST("sydney/auth")      // VU Sydney
-   // or
-   @POST("ort/auth")         // ORT
-   ```
+
 
 3. **Open in Android Studio**
    - Select **File → Open** and choose the project root folder.
@@ -155,3 +151,6 @@ Tests cover:
 - **Name:** HTAY HLAING WIN
 - **Student ID:** S8200193  
 - **Unit:** NIT3213 – Android Application Development
+
+- **Cold Starts:** The API is hosted on a free Render instance. Initial requests (like Login) may take 30+ seconds if the server is sleeping. OkHttp timeouts have been increased to 60s to accommodate this.
+- **JVM Target:** This project uses JVM Target 11 to support modern library features and inlining. Ensure your build environment is using JDK 11+.
